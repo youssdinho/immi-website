@@ -32,11 +32,11 @@
 }
 
 .feature-title {
-  font-family: var(--font-title);
+  font-family: 'Oswald', 'Cairo', sans-serif;
   font-size: 16px;
   font-weight: 600;
   color: var(--white);
-  letter-spacing: 0.5px;
+  letter-spacing: 0;
   margin-bottom: 2px;
 }
 

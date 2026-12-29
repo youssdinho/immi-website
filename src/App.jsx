@@ -41,7 +41,7 @@ function HomePage() {
   return (
     <>
       <SEO
-        description="IMMI Négoce — Fournisseur de coffrets électriques ABS, goulottes et plinthes pour professionnels au Maroc. Basé à Temara. Devis gratuit."
+        description="IMMI Négoce, importateur de matériel électrique au Maroc : coffrets ABS, goulottes et plinthes. Vente en gros à Témara, devis gratuit. استيراد وبيع اللوازم الكهربائية بالجملة"
         url="https://immi-negoce.ma"
       />
       <Navbar />

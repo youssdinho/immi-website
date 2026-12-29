@@ -60,12 +60,14 @@ export default function Hero() {
       <div className="hero-overlay" />
 
       <div className="hero-content">
-        <p className="hero-eyebrow">Solutions Électriques Industrielles</p>
+        <p className="hero-eyebrow">IMMI Négoce · Témara</p>
         <h1 className="hero-title">
-          L'ÉLECTRICITÉ<br />
-          <span>INDUSTRIELLE</span><br />
-          EST NOTRE MÉTIER
+          <span>Importateur</span><br />
+          de matériel électrique
         </h1>
+        <p className="hero-title-ar" lang="ar" dir="rtl">استيراد وبيع اللوازم الكهربائية بالجملة</p>
+        <p className="hero-desc">Coffrets ABS, goulottes et plinthes. Vente en gros, livraison partout au Maroc.</p>
+        <p className="hero-desc hero-desc-ar" lang="ar" dir="rtl">صناديق كهربائية، مجاري الأسلاك وبلانت. التوصيل إلى جميع المدن المغربية.</p>
         <a href="/produits" className="hero-btn">Voir nos produits</a>
       </div>
 

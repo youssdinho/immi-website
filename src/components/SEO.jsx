@@ -8,7 +8,7 @@ export default function SEO({ title, description, url = 'https://immi-negoce.ma'
     if (description) document.querySelector('meta[name="description"][data-default]')?.remove()
   }, [description])
 
-  const fullTitle = title ? `${title} | IMMI Négoce` : 'IMMI Négoce — Électricité Industrielle au Maroc'
+  const fullTitle = title ? `${title} | IMMI Négoce` : 'IMMI Négoce — Importateur de matériel électrique au Maroc'
 
   return (
     <Helmet>
