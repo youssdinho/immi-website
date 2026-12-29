@@ -3,8 +3,8 @@ import './Features.css'
 
 const features = [
   { icon: <FaTags />, title: 'Importateur direct · استيراد مباشر', desc: 'Sans intermédiaire, du fabricant à votre chantier' },
-  { icon: <FaShieldAlt />, title: 'Qualité Garantie', desc: 'Des produits sélectionnés aux normes les plus strictes' },
-  { icon: <FaHeadset />, title: 'Expertise Technique', desc: 'Notre équipe vous conseille pour chaque besoin' },
+  { icon: <FaShieldAlt />, title: 'Qualité Garantie · جودة مضمونة', desc: 'Des produits sélectionnés aux normes les plus strictes' },
+  { icon: <FaHeadset />, title: 'Expertise Technique · خبرة تقنية', desc: 'Notre équipe vous conseille pour chaque besoin' },
 ]
 
 export default function Features() {
