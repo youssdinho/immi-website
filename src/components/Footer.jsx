@@ -21,6 +21,7 @@ export default function Footer() {
               <li><Link to="/a-propos">À propos</Link></li>
               <li><Link to="/contact">Contact</Link></li>
               <li><Link to="/devis">Devis</Link></li>
+              <li><Link to="/politique-de-confidentialite">Politique de confidentialité</Link></li>
             </ul>
           </div>
 

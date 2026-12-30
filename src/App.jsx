@@ -31,6 +31,7 @@ import ProduitsPage from './components/ProduitsPage'
 import AProposPage from './components/AProposPage'
 import ContactPage from './components/ContactPage'
 import DevisPage from './components/DevisPage'
+import ConfidentialitePage from './components/ConfidentialitePage'
 import NotFoundPage from './components/NotFoundPage'
 import WhatsAppButton from './components/WhatsAppButton'
 import VideoSection from './components/VideoSection'
@@ -69,6 +70,7 @@ function App() {
         <Route path="/a-propos" element={<AProposPage />} />
         <Route path="/contact" element={<ContactPage />} />
         <Route path="/devis" element={<DevisPage />} />
+        <Route path="/politique-de-confidentialite" element={<ConfidentialitePage />} />
         <Route path="/produits/plinth" element={<Navigate to="/produits/plinthe" replace />} />
         <Route path="/produits/plinthe/plinthe-au-sol-50x13" element={<Navigate to="/produits/plinthe-au-sol/plinthe-au-sol-50x13" replace />} />
         <Route path="/produits/plinthe/plinthe-au-sol-70x20" element={<Navigate to="/produits/plinthe-au-sol/plinthe-au-sol-70x20" replace />} />

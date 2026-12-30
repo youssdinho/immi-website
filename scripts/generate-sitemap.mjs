@@ -14,6 +14,7 @@ const pages = [
   { path: '/a-propos', priority: '0.7', changefreq: 'yearly' },
   { path: '/contact', priority: '0.8', changefreq: 'yearly' },
   { path: '/devis', priority: '0.8', changefreq: 'yearly' },
+  { path: '/politique-de-confidentialite', priority: '0.3', changefreq: 'yearly' },
 ]
 
 const xml = `<?xml version="1.0" encoding="UTF-8"?>
