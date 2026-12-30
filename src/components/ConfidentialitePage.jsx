@@ -8,7 +8,7 @@ export default function ConfidentialitePage() {
     <>
       <SEO
         title="Politique de confidentialité"
-        description="Politique de confidentialité d'IMMI Négoce : données reçues par les formulaires du site, services externes, application Backup IMMI et vos droits."
+        description="Politique de confidentialité d'IMMI Négoce : données reçues par les formulaires du site, services externes et vos droits."
         url="https://immi-negoce.ma/politique-de-confidentialite"
       />
       <Navbar />
@@ -40,19 +40,6 @@ export default function ConfidentialitePage() {
             Le site utilise Cloudflare et Google Fonts, et peut afficher des contenus YouTube et Google Maps. Si vous
             nous écrivez par WhatsApp, vos messages passent par ce service. Ces services appliquent leurs propres règles.
           </p>
-
-          <h2>Application « Backup IMMI »</h2>
-          <p>
-            Cette application est réservée à l'usage interne d'IMMI Négoce. Elle envoie les sauvegardes de notre
-            logiciel de gestion vers le compte Google Drive de l'entreprise.
-          </p>
-          <ul>
-            <li><strong>Accès :</strong> elle ne consulte, ne modifie et ne supprime que les fichiers qu'elle a elle-même créés.</li>
-            <li><strong>Utilisation :</strong> ces fichiers servent uniquement à la sauvegarde et à la restauration de nos données.</li>
-            <li><strong>Partage :</strong> les données obtenues de Google ne sont ni vendues, ni utilisées pour la publicité, ni transmises à d'autres tiers.</li>
-            <li><strong>Conservation :</strong> 180 jours pour les sauvegardes quotidiennes et 365 jours pour les sauvegardes mensuelles.</li>
-            <li>L'accès peut être retiré à tout moment depuis les paramètres du compte Google.</li>
-          </ul>
 
           <h2>Vos droits</h2>
           <p>
